@@ -91,7 +91,7 @@ struct Program {
 
 fn main() {
     kabuk::calistir(&BILGI, |k| {
-        let d: Depo<Ayar> = Depo::ac(k.veri.join("ayar.json"));
+        let d: Depo<Ayar> = Depo::ac(k.veri.join("secim.json"));
         Program {
             son_ayar: d.clone(),
             d,
