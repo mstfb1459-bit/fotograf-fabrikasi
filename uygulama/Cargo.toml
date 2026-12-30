@@ -1,0 +1,19 @@
+[package]
+name = "fotograf"
+version = "1.0.0"
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "FotografFabrikasi"
+path = "src/main.rs"
+
+[dependencies]
+corseus-ortak = { workspace = true, features = ["resim"] }
+serde.workspace = true
+fast_image_resize = "5"
+jpeg-encoder = "0.6"
+ab_glyph = "0.2"
+
+[build-dependencies]
+corseus-yapim.workspace = true
